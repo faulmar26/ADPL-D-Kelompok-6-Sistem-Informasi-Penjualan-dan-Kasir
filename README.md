@@ -1,14 +1,5 @@
-# MyStore, Frontend SIPK (HTML + CSS + JavaScript)
-Buka `index.html` di browser (tanpa server). Data tersimpan di localStorage browser.
-
-| Peran | Username | Password |
-|---|---|---|
-| Admin | admin | admin123 |
-| Kasir | kasir | kasir123 |
-| Pemilik | pemilik | pemilik123 |
-| Operator | operator | operator123 |
-(`nonaktif / nonaktif123` untuk mencoba akun nonaktif)
-
+# MyStore, Frontend Sistem Informasi Penjualan dan Kasir
+Buka `index.html` di browser (tanpa server).
 Data uji: ubah `js/data.js` (akun, barang, kategori, transaksi contoh, daftar skenario uji), simpan, lalu F5.
 Setiap mengubah data.js, naikkan angka `versi` (sekarang 3) di data.js agar data lama di browser diganti.
 Tombol Login cepat di halaman login langsung masuk memakai akun demo dari data.js.
@@ -24,3 +15,12 @@ Setiap pembayaran juga disalin ke arsip permanen (`localStorage` kunci `sipk_ars
 Arsip TIDAK terhapus saat `SIPK.db.reset()` atau `versi` data dinaikkan: transaksi nyata otomatis digabung kembali, stok dan buku kas ikut disesuaikan.
 Admin/pemilik/operator punya alat: Periksa data (cek total, kembalian, stok, dan bandingkan dengan arsip), Unduh cadangan (JSON), Pulihkan dari berkas.
 Menghapus arsip (tidak disarankan): jalankan `localStorage.removeItem("sipk_arsip_v1")` di konsol.
+
+
+Kelompok: 6
+Judul Sistem: Sistem Informasi Penjualan dan Kasir
+Nama Anggota:
+1. 60225018 - Muhammad Rofi' Ihsan (FR-04)
+2. 60225042 - Magalis Mifta Khuddin Firmansyah (FR-03)
+3. 60225048 - Faka Auliansyah Maulana Ro'ad (FR-01)
+4. 60225070 - Nadya Paramesti Amirasyifa (FR-02)
