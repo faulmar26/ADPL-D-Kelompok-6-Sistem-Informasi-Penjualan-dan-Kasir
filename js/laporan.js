@@ -10,6 +10,9 @@
       if (!v.bulan) return { galat: "Periode tidak valid: pilih bulan terlebih dahulu" };
       var p = v.bulan.split("-"), last = new Date(Number(p[0]), Number(p[1]), 0).getDate();
       awal = v.bulan + "-01"; akhir = v.bulan + "-" + U.pad(last);
+    } else if (mode === "tahunan") {
+      if (!/^\d{4}$/.test(v.tahun || "")) return { galat: "Periode tidak valid: pilih tahun terlebih dahulu" };
+      awal = v.tahun + "-01-01"; akhir = v.tahun + "-12-31";
     } else { awal = v.awal; akhir = v.akhir; }
     if (!awal || !akhir) return { galat: "Periode tidak valid: tanggal wajib diisi" };
     if (akhir < awal) return { galat: "Periode tidak valid: tanggal akhir lebih awal dari tanggal awal" };
